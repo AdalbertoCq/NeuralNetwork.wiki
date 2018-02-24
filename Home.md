@@ -71,4 +71,4 @@ Loss function over different optimizations:
 * Batch size = 128
 * Dropout prob = 0.2
 * Weight Initialization = He over normal distribution.
-`<blockquote class="imgur-embed-pub" lang="en" data-id="a/colS2"><a href="//imgur.com/colS2"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
+![](https://github.com/AdalbertoCq/NeuralNetwork/blob/master/Optimization_plots.png)
