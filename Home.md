@@ -64,4 +64,11 @@ _**Convergence to minima on cost function optimizations:**_
 
 8. Nadam:
     * TODO
-[[https://imgur.com/RTSAc82|Loss function over optimizations]]
+
+Loss function over different optimizations:
+* Learning rate = 0.002
+* Epochs = 25
+* Batch size = 128
+* Dropout prob = 0.2
+* Weight Initialization = He over normal distribution.
+`<blockquote class="imgur-embed-pub" lang="en" data-id="a/colS2"><a href="//imgur.com/colS2"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
