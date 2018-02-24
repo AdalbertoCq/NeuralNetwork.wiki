@@ -65,4 +65,4 @@ _**Convergence to minima on cost function optimizations:**_
 8. Nadam:
     * TODO
 
-![Loss function over optimizations](https://imgur.com/a/colS2)
+![Loss function over optimizations](https://imgur.com/RTSAc82)
