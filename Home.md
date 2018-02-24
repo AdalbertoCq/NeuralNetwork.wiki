@@ -65,10 +65,10 @@ _**Convergence to minima on cost function optimizations:**_
 8. Nadam:
     * TODO
 
-Loss function over different optimizations:
+_**Loss function over different optimizations:**_
 * Learning rate = 0.002
 * Epochs = 25
 * Batch size = 128
 * Dropout prob = 0.2
 * Weight Initialization = He over normal distribution.
-![](https://github.com/AdalbertoCq/NeuralNetwork/blob/master/Optimization_plots.png)
+![Loss function over different optimizations:](https://github.com/AdalbertoCq/NeuralNetwork/blob/master/Optimization_plots.png)
